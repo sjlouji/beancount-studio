@@ -18,8 +18,8 @@
     "@beancount-studio/desktop-bridge": "link:../../packages/desktop-bridge",
     "@types/node": "^22.20.5",
     "electron": "^44.9.0",
-    "electron-builder": "^26.15.3",
-    "typescript": "^7.0.2"
+    "electron-builder": "^26.18.0",
+    "typescript": "^7.1.2"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
